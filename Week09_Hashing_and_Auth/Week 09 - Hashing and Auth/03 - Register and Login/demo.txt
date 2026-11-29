@@ -1,0 +1,3 @@
+alice,$2b$12$b7KSJ/ZZxMZMJAe2XUd/e.M1eb5rAwEt7MiZOzIKKJsH9wXoV0fmq
+bryan,$2b$12$wHsICQjXw77K.797D8w0Ee6nSaARTjTcj06.rqnJC4czbFivhxeSa
+bryan,$2b$12$ab9suFHbApqqNsK9ArJof.t8r9bqT0pboZ4YyWHMD/CD0SJIJI7rO
