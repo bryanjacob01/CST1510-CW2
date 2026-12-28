@@ -1,0 +1,25 @@
+Threat_Type,Severity,Status,Affected_Asset,Response_Time_Minutes,Records_Affected,Incident_ID,Detected_Date
+Phishing,Low,Contained,Email Gateway,18,0,SEC-2001,2026-10-01
+Malware,High,Resolved,Finance Workstation,42,12,SEC-2002,2026-10-01
+Brute Force,Medium,Blocked,VPN Service,9,0,SEC-2003,2026-10-02
+Suspicious Login,Low,Investigating,Cloud Portal,31,0,SEC-2004,2026-10-02
+Ransomware,Critical,Contained,File Server,14,240,SEC-2005,2026-10-03
+Phishing,Medium,Resolved,Email Gateway,26,3,SEC-2006,2026-10-03
+Data Exfiltration,High,Investigating,Customer Database,55,860,SEC-2007,2026-10-04
+Malware,Medium,Contained,Sales Laptop,23,0,SEC-2008,2026-10-04
+Brute Force,Low,Blocked,Admin Portal,7,0,SEC-2009,2026-10-05
+Vulnerability Exploit,High,Resolved,Web Server,38,45,SEC-2010,2026-10-05
+Suspicious Login,Medium,Resolved,Cloud Portal,22,0,SEC-2011,2026-10-06
+Phishing,High,Contained,HR Workstation,17,8,SEC-2012,2026-10-06
+Malware,Critical,Investigating,Engineering Laptop,63,0,SEC-2013,2026-10-07
+Brute Force,Medium,Blocked,VPN Service,11,0,SEC-2014,2026-10-07
+Data Exfiltration,Critical,Contained,Customer Database,12,1250,SEC-2015,2026-10-08
+Vulnerability Exploit,Medium,Resolved,Web Server,29,6,SEC-2016,2026-10-08
+Phishing,Low,Blocked,Email Gateway,8,0,SEC-2017,2026-10-09
+Suspicious Login,High,Investigating,Admin Portal,46,0,SEC-2018,2026-10-09
+Malware,Low,Resolved,Operations Workstation,19,0,SEC-2019,2026-10-10
+Ransomware,High,Contained,Backup Server,21,75,SEC-2020,2026-10-10
+Brute Force,Medium,Blocked,Admin Portal,10,0,SEC-2021,2026-10-11
+Vulnerability Exploit,Critical,Investigating,Payment Service,34,310,SEC-2022,2026-10-11
+Phishing,Medium,Resolved,Email Gateway,24,2,SEC-2023,2026-10-12
+Suspicious Login,Low,Blocked,Cloud Portal,6,0,SEC-2024,2026-10-12

@@ -1,0 +1,25 @@
+Department,Issue_Type,Priority,Status,Resolution_Hours,Satisfaction_Score,Ticket_ID,Opened_Date
+Finance,Password reset,Low,Resolved,0.5,5,IT-1001,2026-10-01
+Human Resources,Software installation,Medium,Resolved,2.1,4,IT-1002,2026-10-01
+Sales,Network access,High,Resolved,3.8,4,IT-1003,2026-10-02
+Operations,Printer issue,Low,Resolved,1.2,5,IT-1004,2026-10-02
+Finance,Email access,Medium,Resolved,1.6,4,IT-1005,2026-10-03
+Engineering,VPN connection,High,Resolved,4.4,3,IT-1006,2026-10-03
+Customer Support,Hardware replacement,Medium,In Progress,6.5,3,IT-1007,2026-10-04
+Marketing,Software installation,Low,Resolved,1.8,5,IT-1008,2026-10-04
+Human Resources,Account access,High,Resolved,2.7,4,IT-1009,2026-10-05
+Operations,Network access,Critical,Resolved,5.2,4,IT-1010,2026-10-05
+Sales,Email access,Low,Resolved,0.8,5,IT-1011,2026-10-06
+Engineering,Performance issue,Medium,In Progress,8.1,3,IT-1012,2026-10-06
+Finance,Hardware replacement,High,Resolved,7.3,4,IT-1013,2026-10-07
+Customer Support,Password reset,Low,Resolved,0.4,5,IT-1014,2026-10-07
+Marketing,VPN connection,Medium,Resolved,3.2,4,IT-1015,2026-10-08
+Operations,Software installation,Low,Resolved,1.4,5,IT-1016,2026-10-08
+Sales,Performance issue,High,Resolved,5.9,3,IT-1017,2026-10-09
+Engineering,Account access,Medium,Resolved,2.3,4,IT-1018,2026-10-09
+Human Resources,Printer issue,Low,Resolved,1.1,5,IT-1019,2026-10-10
+Finance,Network access,Critical,In Progress,10.6,2,IT-1020,2026-10-10
+Customer Support,Email access,Medium,Resolved,2.0,4,IT-1021,2026-10-11
+Marketing,Hardware replacement,High,Resolved,6.8,3,IT-1022,2026-10-11
+Operations,Account access,Low,Resolved,0.7,5,IT-1023,2026-10-12
+Engineering,VPN connection,Medium,Resolved,3.6,4,IT-1024,2026-10-12
